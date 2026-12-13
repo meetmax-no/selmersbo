@@ -1,5 +1,5 @@
 ---
-title: Planlagte foredrag resten af 2026
+title: Planlagte foredrag for 2027
 tag: Foredrag
 date: 2026-08-20
 pinned: false
@@ -13,7 +13,6 @@ draft: false
 
 Vi glæder os til en efterårs- og vinter- og forårssæson med spændende foredrag. Alle foredrag holdes i Selmersbo, og alle er velkomne.
 
-- **Fredag d. 27. november** – Fra garn til barn/v Hanne fra Røde Kors-nørklerne.
 - **Fredag d. 29. januar 2027** - Flugt og fangenskab under tyskernes jødeaktion/v Heinrich Farber.
 - **Fredag d. 26. februar 2027** - Rejse til Nome, Alaska og guldgraverne/v Klavs Weis-Fogh
 - **Fredag d. 19. marts 2027** - Hvad gør vi, når og hvis strøm m.m forsvinder/v Ulrik Svanholm
