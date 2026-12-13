@@ -1,5 +1,5 @@
 ---
-theme: efteraar
+theme: vinter
 name: Selmersbo
 full: Aktivhuset Selmersbo
 tagline: Aktivhuset i Hørsholm
@@ -13,9 +13,7 @@ phone: 4849 4300
 email: selmersbo@horsholm.dk
 facebook: https://www.facebook.com/groups/146686506050448
 mobilepay: '95956'
-footerBlurb: >-
-  Et aktivitets- og samværshus for seniorer i Hørsholm – med plads til alle og
-  god tilgængelighed i ét plan.
+footerBlurb: Et aktivitets- og samværshus for seniorer i Hørsholm – med plads til alle og god tilgængelighed i ét plan.
 hours:
   - day: Mandag
     time: 09.30 – 16.00
