@@ -14,6 +14,6 @@ Kommende quiz'er i 2027: mandag d. 18. januar, d. 15. februar, d. 15. marts, d. 
 
 Vi stiller spørgsmålene – du får 3 svarmuligheder, hvoraf den ene er rigtig. Emnerne kan være film, sport, historie, geografi, gastronomi, almen viden m.m. Du er velkommen til at danne dit eget hold på 4 personer – ellers opretter vi et.
 
-Pris kr. 30,- inkl. kaffe og kage. Tilmelding til kontoret.
+Pris kr. 40,- inkl. kaffe og kage. Tilmelding til kontoret.
 
 [**Se referater og vindere fra tidligere quizzer →**](/quiz)
