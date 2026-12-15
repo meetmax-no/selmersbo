@@ -4,9 +4,10 @@ icon: music
 image: /uploads/jazz.jpg
 day: Tirsdage kl. 18.00
 text: |-
-  Næste gang: Tirsdag 24. november kl. 18.
+  Næste gange:
 
-  Nogle timers jazz – tag lidt mad med.
+  Tirsdag d. 12. januar: Nytårstaffel - og måske et par jazz-indslag.
+  Tirsdag
 status: ''
 forside: false
 order: 90
