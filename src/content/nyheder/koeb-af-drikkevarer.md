@@ -4,7 +4,7 @@ tag: Besked
 date: 2026-08-01
 pinned: true
 order: 1
-image: ''
+image: /uploads/dreamstimefree_14074845.jpg
 summary: Køb jeres drikkevarer i Selmersbo – mange bække små gør en stor å. Tak fordi I støtter huset.
 url: ''
 cta: Læs mere
