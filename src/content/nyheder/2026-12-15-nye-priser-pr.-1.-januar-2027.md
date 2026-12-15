@@ -6,8 +6,9 @@ pinned: false
 order: 0
 image: /uploads/nye priser 2027.JPG
 summary: |-
+  Nye priser pr. 1. januar 2027
   Prisen på faste arrangementer, kaffe og leje af lokaler er ikke blevet ændret de sidste 3 år.
-  Men grundet stigende omkostninger, har bestyrelsen for Selmersbo besluttet at regulere priserne pr. 1. januar 2027. Priserne stiger i gennemsnit 5%. De nye priser pr. 1. januar 2027  fremgår nedenfor.
+  Men grundet stigende omkostninger, har bestyrelsen for Selmersbo besluttet at regulere priserne pr. 1. januar 2027. Priserne stiger i gennemsnit 5%.
 url: ''
 cta: Læs mere
 draft: false
@@ -15,11 +16,7 @@ draft: false
 
 **TIL SELMERSBOS MEDLEMMER**
 
-**NYE PRISER PR. 1. JANUAR 2027**
-
-Prisen på faste arrangementer, kaffe og leje af lokaler er ikke blevet ændret de sidste 3 år.
-
-Men grundet stigende omkostninger, har bestyrelsen for Selmersbo besluttet at regulere priserne pr. 1. januar 2027. Priserne stiger i gennemsnit 5%. De nye priser pr. 1. januar 2027  fremgår nedenfor.
+                                   **NYE PRISER PR. 1. JANUAR 2027**
 
 **Faste arrangementer:**
 
