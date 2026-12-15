@@ -4,7 +4,7 @@ tag: Nyt
 date: 2026-12-15
 pinned: false
 order: 0
-image: /uploads/nye priser 2027.JPG
+image: /uploads/dreamstimefree_13231573.jpg
 summary: |-
   Nye priser pr. 1. januar 2027
   Prisen på faste arrangementer, kaffe og leje af lokaler er ikke blevet ændret de sidste 3 år.
